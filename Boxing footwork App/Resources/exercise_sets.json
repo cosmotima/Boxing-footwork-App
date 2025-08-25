@@ -1,0 +1,285 @@
+[
+    {
+        "id": 1,
+        "difficulty": "Intermediate",
+        "name": "1 - 10",
+        "description": "Essential warm-up routine",
+        "exercise_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        "total_time": 420,
+        "category": "Balance",
+        "is_premium": false,
+        "value": 1
+    },
+    {
+        "id": 2,
+        "name": "11 - 20",
+        "difficulty": "Intermediate",
+        "description": "Beginner endurance",
+        "exercise_ids": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+        "total_time": 600,
+        "is_premium": false,
+        "category": "Balance"
+    },
+    {
+        "id": 3,
+        "name": "Power",
+        "difficulty": "Intermediate",
+        "description": "Advanced Endurance",
+        "exercise_ids": [4, 5, 6, 20, 21, 25, 26, 27, 33, 34, 35, 36, 44],
+        "total_time": 900,
+        "is_premium": true,
+        "category": "Power"
+    },
+    {
+        "id": 4,
+        "name": "Soviet Style: Speed",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Speed training",
+        "exercise_ids": [1, 2, 3, 7, 8, 9, 10, 11, 17, 18, 19, 20, 21, 23, 25, 37, 39, 40, 41, 42, 43, 44],
+        "total_time": 600,
+        "is_premium": true,
+        "category": "Balance"
+    },
+    {
+        "id": 5,
+        "name": "Explosive Power",
+        "difficulty": "Beginner",
+        "description": "Advanced Power training",
+        "exercise_ids": [41, 42, 43, 44, 45, 46, 47],
+        "total_time": 750,
+        "is_premium": true,
+        "category": "Balance"
+    },
+    {
+        "id": 6,
+        "name": "Endurance",
+        "difficulty": "Advanced",
+        "description": "Essential warm-up routine",
+        "exercise_ids": [3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 16, 17, 19, 23, 25, 26, 27, 30, 33, 34, 35, 36, 37, 44, 47],
+        "total_time": 420,
+        "is_premium": false,
+        "category": "Balance"
+    },
+    {
+        "id": 7,
+        "name": "Lightning Feet",
+        "difficulty": "Advanced",
+        "description": "Advanced power training",
+        "exercise_ids": [2, 5, 6, 14, 15, 17, 19, 20, 21, 23, 25, 26, 27, 30, 33, 34, 35, 36, 37, 40, 44, 47],
+        "total_time": 750,
+        "is_premium": true,
+        "category": "Balance"
+    },
+    {
+        "id": 8,
+        "name": "Balance",
+        "difficulty": "Advanced",
+        "description": "Advanced power training",
+        "exercise_ids": [2, 6, 7, 8, 9, 10, 11, 12, 13, 15, 18, 22, 23, 24, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 39, 45, 46],
+        "total_time": 750,
+        "is_premium": true,
+        "category": "Balance"
+    },
+    {
+        "id": 9,
+        "name": "Endurance Like a Pro",
+        "difficulty": "Advanced",
+        "description": "Advanced Endurance training",
+        "exercise_ids": [15, 19, 9, 10, 26, 27, 33, 5, 6, 35, 36, 44, 37],
+        "total_time": 1140,
+        "is_premium": true,
+        "category": "Endurance"
+    },
+    {
+        "id": 10,
+        "name": "Stamina Start-Up",
+        "difficulty": "Intermediate",
+        "description": "Basic Endurance training",
+        "exercise_ids": [3, 15, 17, 23, 19, 30, 33, 35, 36, 37],
+        "total_time": 900,
+        "is_premium": true,
+        "category": "Endurance"
+    },
+    {
+        "id": 11,
+        "name": "Soviet Style: Endurance",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Endurance training",
+        "exercise_ids": [3, 15, 16, 7, 8, 9, 19, 23, 37, 26, 27],
+        "total_time": 900,
+        "is_premium": true,
+        "category": "Endurance"
+    },
+    {
+        "id": 12,
+        "name": "21 - 30",
+        "difficulty": "Intermediate",
+        "description": "Beginner endurance",
+        "exercise_ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+        "total_time": 600,
+        "is_premium": false,
+        "category": "Balance"
+    },
+    {
+        "id": 13,
+        "name": "31 - 47",
+        "difficulty": "Intermediate",
+        "description": "Beginner endurance",
+        "exercise_ids": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+        "total_time": 600,
+        "is_premium": false,
+        "category": "Balance"
+    },
+    {
+        "id": 14,
+        "name": "Strength Endurance",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Endurance",
+        "exercise_ids": [19, 23, 33, 35, 36, 4, 44, 19, 20, 6, 5, 37],
+        "total_time": 1080,
+        "is_premium": true,
+        "category": "Endurance"
+    },
+    {
+        "id": 15,
+        "name": "Soviet Style Debug",
+        "difficulty": "Intermediate",
+        "description": "Intermediate endurance",
+        "exercise_ids": [1, 2, 3, 7, 8, 9, 10, 11, 17, 18, 19, 20, 21, 23, 25, 37, 39, 40, 41, 42, 43, 44],
+        "total_time": 1080,
+        "is_premium": true,
+        "category": "Balance"
+    },
+    {
+        "id": 16,
+        "name": "Soviet Style: Endurance",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Endurance training",
+        "exercise_ids": [3, 15, 16, 7, 8, 9, 19, 23, 37, 26, 27],
+        "total_time": 900,
+        "is_premium": true,
+        "category": "Soviet Style"
+    },
+    {
+        "id": 17,
+        "name": "Soviet Style: Movement",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Movement",
+        "exercise_ids": [16, 22, 24, 1, 18, 11, 41, 43, 42, 45, 46, 17, 25, 30, 23],
+        "total_time": 1350,
+        "is_premium": true,
+        "category": "Soviet Style"
+    },
+    {
+        "id": 18,
+        "name": "Soviet Style: Speed",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Speed training",
+        "exercise_ids": [3, 14, 23, 26, 27, 19, 41, 43, 40, 39, 37],
+        "total_time": 1170,
+        "is_premium": true,
+        "category": "Soviet Style"
+    },
+    {
+        "id": 19,
+        "name": "Speed Basics",
+        "difficulty": "Intermediate",
+        "description": "Basic Speed training",
+        "exercise_ids": [2, 14, 15, 17, 23, 30, 33, 35, 36, 26, 27, 9],
+        "total_time": 990,
+        "is_premium": true,
+        "category": "Speed"
+    },
+    {
+        "id": 20,
+        "name": "Pro-Level Speed",
+        "difficulty": "Intermediate",
+        "description": "Advanced Speed training",
+        "exercise_ids": [17, 23, 19, 25, 40, 20, 21, 47, 34, 5, 6, 37],
+        "total_time": 1080,
+        "is_premium": true,
+        "category": "Speed"
+    },
+    {
+        "id": 21,
+        "name": "Lightning Feet",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Speed training",
+        "exercise_ids": [15, 14, 30, 17, 25, 33, 35, 36, 18, 2],
+        "total_time": 900,
+        "is_premium": true,
+        "category": "Speed"
+    },
+    {
+        "id": 22,
+        "name": "Knockout Power",
+        "difficulty": "Advanced",
+        "description": "Advanced Power training",
+        "exercise_ids": [2, 31, 32, 20, 21, 44, 47, 4, 5, 6, 9, 10, 2],
+        "total_time": 1170,
+        "is_premium": true,
+        "category": "Others"
+    },
+    {
+        "id": 23,
+        "name": "Coordination Champion",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Coordination training",
+        "exercise_ids": [23, 31, 32, 46, 45, 39, 5, 6, 12, 13, 28, 29],
+        "total_time": 1080,
+        "is_premium": true,
+        "category": "Others"
+    },
+    {
+        "id": 24,
+        "name": "Core Power Basics",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Power training",
+        "exercise_ids": [31, 32, 26, 27, 20, 21, 44, 25, 7, 8],
+        "total_time": 1080,
+        "is_premium": true,
+        "category": "Others"
+    },
+    {
+        "id": 25,
+        "name": "Soviet Style: Speed",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Speed training",
+        "exercise_ids": [1, 2, 3, 7, 8, 9, 10, 11, 17, 18, 19, 20, 21, 23, 25, 37, 39, 40, 41, 42, 43, 44],
+        "total_time": 600,
+        "is_premium": true,
+        "category": "Speed"
+    },
+    {
+        "id": 26,
+        "name": "Lightning Feet",
+        "difficulty": "Intermediate",
+        "description": "Intermediate Speed training",
+        "exercise_ids": [15, 14, 30, 17, 25, 33, 35, 36, 18, 2],
+        "total_time": 900,
+        "is_premium": false,
+        "category": "Popular"
+    },
+    {
+        "id": 27,
+        "name": "Core Power Basics",
+        "difficulty": "Advanced",
+        "description": "Advanced Power        training",
+        "exercise_ids": [31, 32, 26, 27, 20, 21, 44, 25, 7, 8],
+        "total_time": 1080,
+        "is_premium": true,
+        "category": "Popular"
+    },
+    {
+        "id": 28,
+        "name": "Stamina Start-Up",
+        "difficulty": "Intermediate",
+        "description": "Basic Endurance training",
+        "exercise_ids": [3, 15, 17, 23, 19, 30, 33, 35, 36, 37],
+        "total_time": 900,
+        "is_premium": true,
+        "category": "Popular"
+    }
+]
+
+ 

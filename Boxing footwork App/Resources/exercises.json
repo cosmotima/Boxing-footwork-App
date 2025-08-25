@@ -1,0 +1,1098 @@
+[
+    {
+        "id": 1,
+        "name": "45-Degree Turns",
+        "tips": [
+            "Turn your entire body",
+            "Keep your knees springy, slightly bent"
+        ],
+        "benefits": [
+            "Movement", "Balance", "Endurance", "Speed"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Keep your weight on your toes",
+            "Rotate by jumping 45 degrees"
+        ],
+        "gif_url": "45_degree_turns.mp4",
+        "photo_url": "45_degree_turns",
+        "default_time": 60
+    },
+    {
+        "id": 2,
+        "name": "Freestyle Split Jump",
+        "tips": [
+            "Do not forget to rotate",
+            "Keep your knees springy, slightly bent"
+        ],
+        "benefits": [
+            "Balance",
+            "Movement",
+            "Endurance"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Keep your weight on your toes",
+            "Jump and spread your legs in opposite directions"
+        ],
+        "gif_url": "freestyle_split_jump.mp4",
+        "photo_url": "freestyle_split_jump",
+        "default_time": 45
+    },
+    {
+        "id": 3,
+        "name": "Leg Thrust",
+        "tips": [
+            "You can use a tennis ball or a weight plate",
+            "Legs almost straight"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Balance",
+            "Speed"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Keep your weight on your toes",
+            "Alternate extending one foot forward",
+            "Rotate around your center"
+        ],
+        "gif_url": "leg_thrust.mp4",
+        "photo_url": "leg_thrust",
+        "default_time": 45
+    },
+    {
+        "id": 4,
+        "name": "Toe Lunges",
+        "tips": [
+            "Perform at your own pace",
+            "The lower you squat - the harder it gets",
+            "You can start with shallow lunges"
+        ],
+        "benefits": [
+            "Balance",
+            "Power",
+            "Endurance"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "Perform alternating lunges",
+            "Place your foot on the ball of your foot",
+            "Jump upwards"
+        ],
+        "gif_url": "toe_lunges.mp4",
+        "photo_url": "toe_lunges.jpg",
+        "default_time": 35
+    },
+    {
+        "id": 5,
+        "name": "Weight Transfer with Punch Left",
+        "tips": [
+            "Do not forget to twist your torso",
+            "Lift and punch simultaneously"
+        ],
+        "benefits": [
+            "Coordination",
+            "Power",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Perform a split lunge, twist onto your front leg",
+            "Feel your weight on the front leg",
+            "Push off with the front leg while punching"
+        ],
+        "gif_url": "weight_transfer_with_punch_left.mp4",
+        "photo_url": "weight_transfer_with_punch_left",
+        "default_time": 40
+    },
+    {
+        "id": 6,
+        "name": "Weight Transfer with Punch Right",
+        "tips": [
+            "Do not forget to twist your torso",
+            "Lift and punch simultaneously"
+        ],
+        "benefits": [
+            "Coordination",
+            "Power",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Perform a split lunge, twist onto your front leg",
+            "Feel your weight on the front leg",
+            "Push off with the front leg while punching"
+        ],
+        "gif_url": "weight_transfer_with_punch_right.mp4",
+        "photo_url": "weight_transfer_with_punch_right",
+        "default_time": 40
+    },
+    {
+        "id": 7,
+        "name": "Punches on One Leg (Left)",
+        "tips": [
+            "Move your free leg with amplitude",
+            "Opposite hand and leg movement"
+        ],
+        "benefits": [
+            "Balance",
+            "Endurance",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand on one leg",
+            "Punch with both hands",
+            "Balance with your free leg"
+        ],
+        "gif_url": "punches_on_one_leg_left.mp4",
+        "photo_url": "punches_on_one_leg_left",
+        "default_time": 40
+    },
+    {
+        "id": 8,
+        "name": "Punches on One Leg (Right)",
+        "tips": [
+            "Move your free leg with amplitude",
+            "Opposite hand and leg movement"
+        ],
+        "benefits": [
+            "Balance",
+            "Endurance",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand on one leg",
+            "Punch with both hands",
+            "Balance with your free leg"
+        ],
+        "gif_url": "punches_on_one_leg_right.mp4",
+        "photo_url": "punches_on_one_leg_right",
+        "default_time": 40
+    },
+    {
+        "id": 9,
+        "name": "Punches on One Leg in Pendulum (Left)",
+        "tips": [
+            "The leg does not move far from the torso",
+            "Maintain the rhythm"
+        ],
+        "benefits": [
+            "Balance",
+            "Endurance",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand on one leg",
+            "Punch with the same-side hand",
+            "Jump forward and backward"
+        ],
+        "gif_url": "punches_on_one_leg_in_pendulum_left.mp4",
+        "photo_url": "punches_on_one_leg_in_pendulum_left",
+        "default_time": 40
+    },
+    {
+        "id": 10,
+        "name": "Punches on One Leg in Pendulum (Right)",
+        "tips": [
+            "The leg does not move far from the torso",
+            "Maintain the rhythm"
+        ],
+        "benefits": [
+            "Balance",
+            "Endurance",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand on one leg",
+            "Punch with the same-side hand",
+            "Jump forward and backward"
+        ],
+        "gif_url": "punches_on_one_leg_in_pendulum_right.mp4",
+        "photo_url": "punches_on_one_leg_in_pendulum_right",
+        "default_time": 40
+    },
+    {
+        "id": 11,
+        "name": "Pull Back and Step-In",
+        "tips": [
+            "Keep your weight in the middle",
+            "Ensure one leg stays in place"
+        ],
+        "benefits": [
+            "Movement",
+            "Coordination",
+            "Rhythm and Tempo",
+            "Speed"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand in a stance",
+            "Keep one foot stationary",
+            "Move the other foot back and forth"
+        ],
+        "gif_url": "pull_back_and_step_in.mp4",
+        "photo_url": "pull_back_and_step_in",
+        "default_time": 45
+    },
+    {
+        "id": 12,
+        "name": "Step, Shift, Turn, Punch",
+        "tips": [
+            "Choose your own pace",
+            "Engage your torso"
+        ],
+        "benefits": [
+            "Movement",
+            "Power",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "Front foot forward",
+            "Back foot sideways",
+            "Rotate and punch"
+        ],
+        "gif_url": "step_shift_turn_punch.mp4",
+        "photo_url": "step_shift_turn_punch",
+        "default_time": 35
+    },
+    {
+        "id": 13,
+        "name": "Step, Pivot, Punch",
+        "tips": [
+            "Do not step too far on the first move",
+            "Push off with your back foot during rotation"
+        ],
+        "benefits": [
+            "Movement",
+            "Power",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "Perform a jab with a step",
+            "Shift your front foot sideways",
+            "Rotate and throw a combination"
+        ],
+        "gif_url": "step_pivot_punch.mp4",
+        "photo_url": "step_pivot_punch",
+        "default_time": 35
+    },
+    {
+        "id": 14,
+        "name": "Switch with Lunge",
+        "tips": [
+            "Do not raise your legs too high",
+            "Do not shift your weight completely during the lunge"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Feet shoulder-width apart",
+            "Quick step on the balls of your feet",
+            "Sharp lateral lunge"
+        ],
+        "gif_url": "switch_with_lunge.mp4",
+        "photo_url": "switch_with_lunge",
+        "default_time": 40
+    },
+    {
+        "id": 15,
+        "name": "Side-to-Side Shuffles",
+        "tips": [
+            "Keep your knees springy, slightly bent",
+            "Speed up if you can"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Keep your weight on your toes",
+            "Take short steps"
+        ],
+        "gif_url": "side_to_side_shuffles.mp4",
+        "photo_url": "side_to_side_shuffles",
+        "default_time": 40
+    },
+    {
+        "id": 16,
+        "name": "Moving in a Circle",
+        "tips": [
+            "Maintain a stable stance",
+            "Focus on your hands and torso"
+        ],
+        "benefits": [
+            "Movement",
+            "Coordination",
+            "Endurance"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Move with side steps",
+            "Shift around a chosen point",
+            "Change direction and throw punches"
+        ],
+        "gif_url": "moving_in_a_circle.mp4",
+        "photo_url": "moving_in_a_circle",
+        "default_time": 45
+    },
+    {
+        "id": 17,
+        "name": "90-Degree Turns",
+        "tips": [
+            "Move on soft knees",
+            "Try not to lower your heel"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand frontally",
+            "Jump and turn 90 degrees",
+            "Return by pushing off with both feet"
+        ],
+        "gif_url": "90_degree_turns.mp4",
+        "photo_url": "90_degree_turns",
+        "default_time": 45
+    },
+    {
+        "id": 18,
+        "name": "Jump Switch",
+        "tips": [
+            "Move on soft knees",
+            "Try not to lower your heel",
+            "Choose a spot on the floor and alternate your feet"
+        ],
+        "benefits": [
+            "Movement",
+            "Coordination",
+            "Rhythm and Tempo",
+            "Endurance",
+            "Balance"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand in a boxing stance",
+            "Bring the back foot to meet the front foot",
+            "Then place the front foot where the back foot was",
+            "Then step back with the back foot"
+        ],
+        "gif_url": "jump_switch.mp4",
+        "photo_url": "jump_switch",
+        "default_time": 45
+    },
+    {
+        "id": 19,
+        "name": "Step-In with Punches",
+        "tips": [
+            "Start at a slow pace",
+            "Move on soft knees"
+        ],
+        "benefits": [
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Feet shoulder-width apart",
+            "Alternate steps forward and backward",
+            "Punch with the same-side hand"
+        ],
+        "gif_url": "step_in_with_punches.mp4",
+        "photo_url": "step_in_with_punches",
+        "default_time": 45
+    },
+    {
+        "id": 20,
+        "name": "Squat with Jab",
+        "tips": [
+            "Do not squat too deeply",
+            "Keep your movements light",
+            "Punch simultaneously with the rise from the squat"
+        ],
+        "benefits": [
+            "Power",
+            "Coordination",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Boxing stance",
+            "Perform a half squat",
+            "Rise and throw a jab"
+        ],
+        "gif_url": "squat_with_jab.mp4",
+        "photo_url": "squat_with_jab",
+        "default_time": 40
+    },
+    {
+        "id": 21,
+        "name": "Squat with Cross",
+        "tips": [
+            "Do not squat too deeply",
+            "Keep your movements light",
+            "Punch simultaneously with the rise from the squat"
+        ],
+        "benefits": [
+            "Power",
+            "Coordination",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Boxing stance",
+            "Perform a half squat",
+            "Rise and throw a rear-hand punch"
+        ],
+        "gif_url": "squat_with_cross.mp4",
+        "photo_url": "squat_with_cross",
+        "default_time": 40
+    },
+    {
+        "id": 22,
+        "name": "45-Degree Jumps Left",
+        "tips": [
+            "Do not place your feet too wide or narrow",
+            "Move on soft knees",
+            "Keep your feet parallel to each other"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Jump and turn 45 degrees, left foot forward",
+            "Immediately jump back to the starting position"
+        ],
+        "gif_url": "45_degree_jumps_left.mp4",
+        "photo_url": "45_degree_jumps_left",
+        "default_time": 45
+    },
+    {
+        "id": 23,
+        "name": "Turns with Punches (Both Sides)",
+        "tips": [
+            "Do not place your feet too wide or narrow",
+            "Move on soft knees",
+            "Keep your feet parallel to each other"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Jump and turn 45 degrees",
+            "As you turn, throw a punch with the lead hand",
+            "Immediately jump back to the starting position"
+        ],
+        "gif_url": "turns_with_punches_both_sides.mp4",
+        "photo_url": "turns_with_punches_both_sides",
+        "default_time": 40
+    },
+    {
+        "id": 24,
+        "name": "45-Degree Jumps Right",
+        "tips": [
+            "Do not place your feet too wide or narrow",
+            "Move on soft knees",
+            "Keep your feet parallel to each other"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Jump and turn 45 degrees, right foot forward",
+            "Immediately jump back to the starting position"
+        ],
+        "gif_url": "45_degree_jumps_right.mp4",
+        "photo_url": "45_degree_turns_right",
+        "default_time": 45
+    },
+    {
+        "id": 25,
+        "name": "180-Degree Turns",
+        "tips": [
+            "Engage your torso",
+            "Focus on footwork"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Jump and turn 180 degrees",
+            "Immediately jump back to the starting position"
+        ],
+        "gif_url": "180_degree_turns.mp4",
+        "photo_url": "180_degree_turns",
+        "default_time": 35
+    },
+    {
+        "id": 26,
+        "name": "Split Jump with Left Cross",
+        "tips": [
+            "Do not forget to work with your pelvis",
+            "Twist during the punch"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Lunge forward with the right foot while punching with the left hand",
+            "Immediately jump back to the starting position"
+        ],
+        "gif_url": "split_jump_with_left_cross.mp4",
+        "photo_url": "split_jump_with_left_cross",
+        "default_time": 40
+    },
+    {
+        "id": 27,
+        "name": "Split Jump with Right Cross",
+        "tips": [
+            "Do not forget to work with your pelvis",
+            "Twist during the punch"
+        ],
+        "benefits": [
+            "Movement",
+            "Balance",
+            "Speed",
+            "Coordination",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Lunge forward with the left foot while punching with the right hand",
+            "Immediately jump back to the starting position"
+        ],
+        "gif_url": "split_jump_with_right_cross.mp4",
+        "photo_url": "split_jump_with_right_cross",
+        "default_time": 40
+    },
+    {
+        "id": 28,
+        "name": "Side Step to the Left",
+        "tips": [
+            "Shift your weight to the lead foot after stepping",
+            "Push off with the back foot",
+            "\"Sit\" onto the lead foot"
+        ],
+        "benefits": [
+            "Balance",
+            "Coordination",
+            "Movement"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "Boxing stance",
+            "Step sideways with the lead foot, pushing off with the back foot",
+            "Rotate your pelvis and torso"
+        ],
+        "gif_url": "side_step_to_the_left.mp4",
+        "photo_url": "side_step_to_the_left",
+        "default_time": 35
+    },
+    {
+        "id": 29,
+        "name": "Side Step to the Right",
+        "tips": [
+            "Shift your weight to the back foot after stepping",
+            "Push off with the front foot",
+            "\"Sit\" onto the back foot"
+        ],
+        "benefits": [
+            "Balance",
+            "Coordination",
+            "Movement"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "Boxing stance",
+            "Bring the lead foot closer to your body",
+            "Step sideways with the back foot, pushing off with the lead foot",
+            "Rotate your pelvis and torso"
+        ],
+        "gif_url": "side_step_to_the_right.mp4",
+        "photo_url": "side_step_to_the_right",
+        "default_time": 35
+    },
+    {
+        "id": 30,
+        "name": "Leg Cross with Hip Rotation",
+        "tips": [
+            "Ensure your pelvis rotates",
+            "The torso should not over-rotate"
+        ],
+        "benefits": [
+            "Balance",
+            "Movement",
+            "Endurance",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Stand in a frontal stance",
+            "Rotate your pelvis as you move one foot forward and the other backward",
+            "Return to the starting position"
+        ],
+        "gif_url": "leg_cross_with_hip_rotation.mp4",
+        "photo_url": "leg_cross_with_hip_rotation",
+        "default_time": 40
+    },
+    {
+        "id": 31,
+        "name": "Twist with Jab",
+        "tips": [
+            "Rotate the hip",
+            "Twist the torso"
+        ],
+        "benefits": [
+            "Coordination",
+            "Rhythm and Tempo",
+            "Power"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "In a boxing stance, twist by shifting your weight onto the lead foot",
+            "Touch the lead foot with your hand",
+            "Return to stance with a jab"
+        ],
+        "gif_url": "twist_with_jab.mp4",
+        "photo_url": "twist_with_jab",
+        "default_time": 40
+    },
+    {
+        "id": 32,
+        "name": "Twist with Cross",
+        "tips": [
+            "Rotate the hip",
+            "Twist the torso"
+        ],
+        "benefits": [
+            "Coordination",
+            "Rhythm and Tempo",
+            "Power"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "In a boxing stance, twist by shifting your weight onto the back foot",
+            "Touch the back foot with your hand",
+            "Return to stance, throwing a rear-hand punch"
+        ],
+        "gif_url": "twist_with_cross.mp4",
+        "photo_url": "twist_with_cross",
+        "default_time": 40
+    },
+    {
+        "id": 33,
+        "name": "Side-to-Side Foot Switch",
+        "tips": [
+            "The weight should be entirely on one leg",
+            "Begin movement with the free leg first"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Power",
+            "Rhythm and Tempo",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Weight on one leg",
+            "Step with the free leg",
+            "Switch the supporting leg"
+        ],
+        "gif_url": "side_to_side_foot_switch.mp4",
+        "photo_url": "side_to_side_foot_switch",
+        "default_time": 40
+    },
+    {
+        "id": 34,
+        "name": "Side-to-Side Foot Switch with Punches",
+        "tips": [
+            "The weight should be entirely on one leg",
+            "Begin movement with the free leg first",
+            "Punch using the leg as a spring"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Power",
+            "Rhythm and Tempo",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Weight on one leg",
+            "Step with the free leg",
+            "Switch the supporting leg",
+            "Throw a punch"
+        ],
+        "gif_url": "side_to_side_foot_switch_with_punches.mp4",
+        "photo_url": "side_to_side_foot_switch_with_punches",
+        "default_time": 40
+    },
+    {
+        "id": 35,
+        "name": "Foot Switch Orthodox",
+        "tips": [
+            "The weight should be entirely on one leg",
+            "Begin movement with the free leg first"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Power",
+            "Rhythm and Tempo",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Weight on one leg",
+            "Step with the free leg",
+            "Switch the supporting leg"
+        ],
+        "gif_url": "foot_switch_orthodox.mp4",
+        "photo_url": "foot_switch_orthodox",
+        "default_time": 40
+    },
+    {
+        "id": 36,
+        "name": "Foot Switch Southpaw",
+        "tips": [
+            "The weight should be entirely on one leg",
+            "Begin movement with the free leg first"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Power",
+            "Rhythm and Tempo",
+            "Speed"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Weight on one leg",
+            "Step with the free leg",
+            "Switch the supporting leg"
+        ],
+        "gif_url": "foot_switch_southpaw.mp4",
+        "photo_url": "foot_switch_southpaw",
+        "default_time": 40
+    },
+    {
+        "id": 37,
+        "name": "Punches from Forward Stance with Jump",
+        "tips": [
+            "Speed up toward the end of the exercise",
+            "If the left hand punches, the right knee lifts"
+        ],
+        "benefits": [
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Feet shoulder-width apart, frontal stance",
+            "Throw a punch",
+            "Step with the opposite foot"
+        ],
+        "gif_url": "punches_from_forward_stance_with_jump.mp4",
+        "photo_url": "punches_from_forward_stance_with_jump",
+        "default_time": 40
+    },
+    {
+        "id": 38,
+        "name": "Slips",
+        "tips": [
+            "Do not forget to twist your torso",
+            "\"Sit\" onto the supporting leg"
+        ],
+        "benefits": [
+            "Balance",
+            "Coordination"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "Boxing stance",
+            "Alternate twisting",
+            "Rotate your foot and pelvis"
+        ],
+        "gif_url": "slips.mp4",
+        "photo_url": "slips",
+        "default_time": 45
+    },
+    {
+        "id": 39,
+        "name": "One Two Pendulum",
+        "tips": [
+            "Punches should flow smoothly from the motion",
+            "During the cross, shift your weight to the front leg"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Short movement with both feet simultaneously",
+            "Movement combined with a jab",
+            "Immediately follow the jab with a cross"
+        ],
+        "gif_url": "1_2_pendulum.mp4",
+        "photo_url": "1_2_pendulum",
+        "default_time": 40
+    },
+    {
+        "id": 40,
+        "name": "Jab Pendulum",
+        "tips": [
+            "Punches should flow smoothly from the motion",
+            "The jab can be thrown when entering or exiting"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Move forward and backward",
+            "While moving forward, throw a jab",
+        ],
+        "gif_url": "jab_pendulum.mp4",
+        "photo_url": "jab_pendulum",
+        "default_time": 40
+    },
+    {
+        "id": 41,
+        "name": "Pendulum with Pull Back",
+        "tips": [
+            "Also lean your torso back",
+            "Move on soft knees",
+            "Do not jump using your hips - you'll tire quickly"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Move in a shuttle step",
+            "Push off with the lead foot and step back with the rear",
+            "Pull the rear foot back into position"
+        ],
+        "gif_url": "pendulum_with_pull_back.mp4",
+        "photo_url": "pendulum_with_pull_back",
+        "default_time": 40
+    },
+    {
+        "id": 42,
+        "name": "Pendulum",
+        "tips": [
+            "Slightly bend your leg - it will be easier",
+            "Move with your feet",
+            "Heel contact with the ground should be light",
+            "Do not jump using your hips - you'll tire quickly"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Movement is sequential",
+            "Weight shifts from one foot to the other",
+            "Lightly touch the ground with your heel"
+        ],
+        "gif_url": "pendulum.mp4",
+        "photo_url": "pendulum",
+        "default_time": 40
+    },
+    {
+        "id": 43,
+        "name": "Pendulum with Step-In",
+        "tips": [
+            "Move with your feet",
+            "Move on soft knees",
+            "Do not jump using your hips - you'll tire quickly"
+            
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Speed",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Move in a shuttle step",
+            "Push off with the rear foot and step with the front",
+            "Pull the rear foot back into position"
+        ],
+        "gif_url": "pendulum_with_step_in.mp4",
+        "photo_url": "pendulum_with_step_in",
+        "default_time": 40
+    },
+    {
+        "id": 44,
+        "name": "Pendulum with Squat",
+        "tips": [
+            "Feel the difference in movement from the hips and ankles"        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Power"
+        ],
+        "difficulty": "Hard",
+        "instructions": [
+            "In the forward phase of movement, perform a squat",
+            "Push off as you move backward",
+            "Pump arms in running motion"
+        ],
+        "gif_url": "pendulum_with_squat.mp4",
+        "photo_url": "pendulum_with_squat",
+        "default_time": 35
+    },
+    {
+        "id": 45,
+        "name": "Jab with Step-In",
+        "tips": [
+            "The rear hand should stay in place",
+            "The step should not be too long",
+            "Return the hand to its starting position after punching"
+        ],
+        "benefits": [
+            "Coordination",
+            "Endurance",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Easy",
+        "instructions": [
+            "From a boxing stance",
+            "Step forward and jab simultaneously",
+            "Immediately return to the starting position"
+        ],
+        "gif_url": "jab_with_step_in.mp4",
+        "photo_url": "jab_with_step_in",
+        "default_time": 45
+    },
+    {
+        "id": 46,
+        "name": "Cross with Step",
+        "tips": [
+            "Watch your technique",
+            "Do not try to do it too quickly",
+            "Return the hand to its starting position after punching"
+        ],
+        "benefits": [
+            "Coordination",
+            "Endurance",
+            "Rhythm and Tempo"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "From a boxing stance",
+            "Step sideways with the rear foot",
+            "Throw a cross while stepping with the lead foot"
+        ],
+        "gif_url": "cross_with_step.mp4",
+        "photo_url": "cross_with_step",
+        "default_time": 40
+    },
+    {
+        "id": 47,
+        "name": "Switching the Lead Foot from Fighting Stance",
+        "tips": [
+            "The weight should be entirely on one leg",
+            "Begin movement with the free leg first",
+            "Punch using the leg as a spring"
+        ],
+        "benefits": [
+            "Movement",
+            "Endurance",
+            "Coordination",
+            "Power",
+            "Balance"
+        ],
+        "difficulty": "Medium",
+        "instructions": [
+            "Weight on one leg",
+            "Step with the free leg",
+            "Switch the supporting leg",
+            "Throw a punch"
+        ],
+        "gif_url": "switching_the_lead_foot_from_stance.mp4",
+        "photo_url": "switching_the_lead_foot_from_stance",
+        "default_time": 40
+    }
+]
